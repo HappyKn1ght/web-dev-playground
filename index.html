@@ -3,9 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Practice HTML, CSS, and JavaScript by recreating real-world UI components in a live interactive playground."
+    />
+
     <title>Web Dev Playground — Real-World UI Practice</title>
     <link rel="stylesheet" href="./css/style.css" />
-    <link rel="icon" type="image/svg+xml" href="./assests/icons/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <script src="./js/challenges.js" defer></script>
     <script src="./js/script.js" defer></script>
   </head>
   <body>
@@ -13,19 +19,67 @@
       <a href="index.html">Web Dev Playground</a>
       <nav aria-label="Primary navigation">
         <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="#challenges">Challenges</a></li>
-          <li><a href="#components">UI Components</a></li>
           <li><a href="#how-it-works">How It Works</a></li>
-          <li><a href="#playground">Playground</a></li>
+          <li><a href="playground.html">Playground</a></li>
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <section class="intro" id="home">
+        <h1>Practice. Build. Improve.</h1>
+        <p>
+          Learn HTML, CSS and JavaScript by recreating real-world UI components
+          through practical challenges.
+        </p>
+        <div class="hero-action">
+          <a href="#challenges" class="btn btn-primary"
+            >Explore Challenges <span aria-hidden="true">→</span></a
+          >
+          <a href="playground.html" class="btn btn-secondary">Playground</a>
+        </div>
+      </section>
+      <section id="challenges">
+        <h2>Featured UI Components</h2>
+        <div id="challenge-grid">
+          <!-- Temporary first card until script.js loads them automatically -->
+          <article class="challenge-card">
+            <h3>YouTube Subscribe Button</h3>
+            <p>Level 1 • Basic CSS Pill &amp; Hover State</p>
+            <a href="playground.html"
+              >Start Challenge <span aria-hidden="true">→</span></a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section id="how-it-works">
+        <h2>How It Works</h2>
+        <ol>
+          <li>
+            <strong>Pick a Component:</strong> Choose a real-world button or
+            input.
+          </li>
+          <li>
+            <strong>Code It Live:</strong> Write HTML, CSS, and JS side by side.
+          </li>
+          <li>
+            <strong>Compare &amp; Level Up:</strong> Check the solution and
+            advance to the next level.
+          </li>
+        </ol>
+      </section>
+    </main>
     <footer>
       <p>
-        Web Dev Playground — Practice real-world UI components step by step.
+        &lt;/&gt; &copy; <span id="year">2026</span> Web Dev Playground. All
+        rights reserved. Built for hands-on web development practice.
       </p>
-      <p>&copy;2026 Web Dev Playground. All rights reserved</p>
+      <p>Made with ❤️ and ☕ in India</p>
+      <a href="mailto:happykn1ghtr7@gmail.com" class="dev-contact"
+        >Contact Developer</a
+      >
     </footer>
   </body>
 </html>

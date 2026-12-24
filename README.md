@@ -111,7 +111,7 @@ The project will be developed in phases, starting with the basic website structu
 ### Phase 1 — Homepage Development
 
 - [x] Create the homepage HTML structure.
-- [ ] Build the navigation bar.
+- [x] Build the navigation bar.
 - [ ] Create the hero section.
 - [ ] Add featured UI components.
 - [ ] Create challenge categories.

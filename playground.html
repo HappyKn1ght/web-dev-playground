@@ -37,51 +37,64 @@
     </header>
     <main class="playground-layout">
       <section class="editor">
+        <h1>Playground</h1>
         <div class="editor-toolbar">
           <button type="button" id="format-btn">Format</button>
           <button type="button" id="run-btn">Run</button>
           <button type="button" id="reset-btn">Reset</button>
         </div>
 
-        <div class="editor-group">
-          <label for="html-editor">HTML</label>
+        <details open class="editor-group">
+          <summary>HTML</summary>
           <textarea
+            aria-label="HTML editor"
             name="html-editor"
             id="html-editor"
             spellcheck="false"
           ></textarea>
-        </div>
+        </details>
 
-        <div class="editor-group">
-          <label for="css-editor">CSS</label>
+        <details open class="editor-group">
+          <summary>CSS</summary>
           <textarea
+            aria-label="CSS editor"
             name="css-editor"
             id="css-editor"
             spellcheck="false"
           ></textarea>
-        </div>
+        </details>
 
-        <div class="editor-group">
-          <label for="js-editor">JavaScript</label>
+        <details open class="editor-group">
+          <summary>JavaScript</summary>
           <textarea
+            aria-label="JavaScript editor"
             name="js-editor"
             id="js-editor"
             spellcheck="false"
           ></textarea>
-        </div>
+        </details>
       </section>
       <section class="editor-output">
         <div class="editor-preview">
-          <h2>Preview</h2>
+          <div class="panel-header">
+            <h2>Preview</h2>
+            <label class="auto-preview-toggle">
+              <input type="checkbox" id="auto-preview" checked />
+              Auto preview
+            </label>
+          </div>
           <iframe
             id="live-preview"
             title="Live output preview"
             sandbox="allow-scripts"
           ></iframe>
         </div>
+
         <div class="editor-console">
-          <h2>Console</h2>
-          <button type="button" id="clear-console-btn">Clear</button>
+          <div class="panel-header">
+            <h2>Console</h2>
+            <button type="button" id="clear-console-btn">Clear</button>
+          </div>
           <div id="console-output" aria-live="polite"></div>
         </div>
       </section>

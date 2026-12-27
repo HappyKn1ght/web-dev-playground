@@ -11,6 +11,7 @@
 
     <title>Challenges | Web Dev Playground</title>
     <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/playground.css" />
     <link rel="stylesheet" href="./css/challenges.css" />
     <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
     <script src="./js/challenges.js" defer></script>
@@ -67,7 +68,12 @@
 
         <details id="solution-drawer">
           <summary>View Solution</summary>
-          <pre><code id="solution-code">/* Solution loads here from challenges.js */</code></pre>
+          <h3>HTML</h3>
+          <pre><code id="solution-html"></code></pre>
+          <h3>CSS</h3>
+          <pre><code id="solution-css"></code></pre>
+          <h3>JavaScript</h3>
+          <pre><code id="solution-js"></code></pre>
         </details>
       </section>
       <section class="editor">
@@ -105,6 +111,10 @@
         </div>
       </section>
       <section class="editor-output">
+        <div class="target-preview">
+          <h2>Target Output</h2>
+          <div id="target-box"></div>
+        </div>
         <div class="editor-preview">
           <h2>Preview</h2>
           <iframe
